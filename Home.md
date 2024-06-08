@@ -1,3 +1,3 @@
-Welcome to the hello-world wiki!
+# Welcome to the hello-world wiki!
 
-I like to play around with all the GitHub stuff. 
+It is a wiki.
